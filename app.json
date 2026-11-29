@@ -1,8 +1,8 @@
 {.  
   "name":"BRIGHTON-MD",
   "description":"BRIGHTON-MD has been made to ease your Whatsapp Stress, We have added 300+ features make your Whatsapp experience amazing!!!",
-  "logo": "https://telegra.ph/file/14c9012242b770010e55e.jpg",
-  "keywords": ["falcon", "bot", "whatsapp bot", "multi device", "falcon-md"],
+  "logo": "logo": "https://files.catbox.moe/h2wfrc.jpg",
+  "keywords": ["brighton", "bot", "whatsapp bot", "multi device", "brighton-md"],
   "success_url": "/",
 
   "env": {
