@@ -1,4 +1,4 @@
-Chicken no/**
+SabaChicken no/**
 * @project_name BRIGHTON-MD
 * @authors Mremex Mushi
 * @description The main hope of creating this bot is to take full advantage of the WhatsApp app and make its work easier
@@ -14,8 +14,8 @@ function convertToBool(text, fault = 'true') {
 }
 module.exports = {
 SESSION_ID: process.env.SESSION_ID || "Enter your session-id",
-BOT_NUMBER: process.env.BOT_NUMBER || "Enter your botnumber (without + mark and spaces)",
-PASSWORD: process.env.PASSWORD || "Enter you like password",
+BOT_NUMBER: process.env.BOT_NUMBER || 255726174439
+PASSWORD: process.env.PASSWORD || @Brighton9002
 GITHUB_USERNAME: process.env.GITHUB_USERNAME || "Enter your github username",
 GITHUB_AUTH_TOKEN: process.env.GITHUB_AUTH_TOKEN || "Enter your GITHUB_AUTH_TOKEN"
 };
