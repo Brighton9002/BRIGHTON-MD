@@ -13,9 +13,9 @@ function convertToBool(text, fault = 'true') {
     return text === fault ? true : false;
 }
 module.exports = {
-SESSION_ID: process.env.SESSION_ID || "Enter your session-id",
-BOT_NUMBER: process.env.BOT_NUMBER || 255726174439
-PASSWORD: process.env.PASSWORD || @Brighton9002
-GITHUB_USERNAME: process.env.GITHUB_USERNAME || "Enter your github username",
+SESSION_ID: process.env.SESSION_ID || ""Brighton9002"
+BOT_NUMBER: process.env.BOT_NUMBER || "255726174439"
+PASSWORD: process.env.PASSWORD || "@Brighton9002"
+GITHUB_USERNAME: process.env.GITHUB_USERNAME || ""Brighton9002"
 GITHUB_AUTH_TOKEN: process.env.GITHUB_AUTH_TOKEN || "Enter your GITHUB_AUTH_TOKEN"
 };
