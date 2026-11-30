@@ -1,9 +1,9 @@
 /**
-* @project_name FALCON-MD.
-* @authors FALCON-MD
+* @project_name BRIGHTON-MD
+* @authors BRIGHTON-MD
 * @description The main hope of creating this bot is to take full advantage of the WhatsApp app and make its work easier
 
-© 2024 FALCON-MD. All rights reserved.
+© 2024 BRIGHTON-MD. All rights reserved.
 Licensed under the  GPL-3.0 License;
 you may not use this file except in compliance with the License.*/
 
