@@ -1,8 +1,8 @@
-/**
-* @project_name FALCON-MD.
-* @authors PSYCHO_BABA
+Chicken no/**
+* @project_name BRIGHTON-MD
+* @authors Mremex Mushi
 * @description The main hope of creating this bot is to take full advantage of the WhatsApp app and make its work easier
-©  2025 FALCON-MD. All rights reserved.
+©  2025 BRIGHTON-MD . All rights reserved.
 Licensed under the  GPL-3.0 License;
 you may not use this file except in compliance with the License.*/
 
