@@ -1,4 +1,4 @@
-{
+Honey{
 "name": "BRIGHTON-MD",
 "version": "2.0.6",
 "description": "BRIGHTON-MD has been designed to make things easier and fun while using WhatsApp. 👨‍💻❤️",
@@ -73,7 +73,7 @@
 "betabotz-tools":"0.0.6",
 "tesseract.js":"2.0.1",
 "@sl-code-lords/si-subdl":"1.1.1",
-"@xct007/frieren-scraper":"git+https://github.com/xct007/frieren-scraper.git",
+"@xct007/frieren-scraper":"https://github.com/xct007/frieren-scraper.git",
 "ytdl-secktor":"latest",
 "@sl-code-lords/movie-dl":"1.1.0",
 "fb-info-video":"1.0.2",
