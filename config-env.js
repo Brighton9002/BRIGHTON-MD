@@ -1,4 +1,4 @@
-SabaChicken no/**
+/**
 * @project_name BRIGHTON-MD
 * @authors Mremex Mushi
 * @description The main hope of creating this bot is to take full advantage of the WhatsApp app and make its work easier
