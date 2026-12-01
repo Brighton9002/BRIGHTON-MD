@@ -89,7 +89,7 @@
 "cc-suite":"1.0.5",
 "btch-downloader":"2.3.1-alpha",
 "buffer-url":"1.0.0",
-"@sasmeee/wabetainfo":"1.1.1",
+"@sasmeee/wabetainfo":"latest",
 "nima-wabeta-info":"1.0.5",
 "@vitalets/google-translate-api":"9.2.0",
 "is-standard-emoji":"1.0.0",
