@@ -41,7 +41,7 @@
 "ffmpeg": "^0.0.4",
 "fluent-ffmpeg": "^2.1.2",
 "crypto-js":"latest",
-"youtubedl-core":"git+https://github.com/SACHIBOT/sachibot-youtubedl.git",
+"youtubedl-core":https://github.com/SACHIBOT/sachibot-youtubedl.git",
 "node-fetch": "^2.6.1" ,
 "megajs": "^1.1.0",
 "file-type": "^16.5.3",
