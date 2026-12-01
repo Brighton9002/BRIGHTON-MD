@@ -1,4 +1,4 @@
-{
+Bus bus{
 "name": "BRIGHTON-MD",
 "version": "2.0.6",
 "description": "BRIGHTON-MD has been designed to make things easier and fun while using WhatsApp. 👨‍💻❤️",
@@ -37,11 +37,11 @@
 "path": "^0.12.7",
 "form-data": "^4.0.0",
 "@ffmpeg-installer/ffmpeg": "^1.1.0",  
-"Sachibot-Spotifydl":https://github.com/SACHIBOT/Sachibot-Spotifydl.git",
+"Sachibot-Spotifydl":"https://github.com/SACHIBOT/Sachibot-Spotifydl.git",
 "ffmpeg": "^0.0.4",
 "fluent-ffmpeg": "^2.1.2",
 "crypto-js":"latest",
-"youtubedl-core":https://github.com/SACHIBOT/sachibot-youtubedl.git",
+"youtubedl-core":"https://github.com/SACHIBOT/sachibot-youtubedl.git",
 "node-fetch": "^2.6.1" ,
 "megajs": "^1.1.0",
 "file-type": "^16.5.3",
