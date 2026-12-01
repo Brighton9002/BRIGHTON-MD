@@ -10,7 +10,6 @@
 },
 "dependencies": {
 "@whiskeysockets/baileys":"^6.7.0",
-"@sampandey001/baileys":"https://github.com/prabathLK/PRABATH-MD-baileys.git", 
 "@adiwajshing/keyed-db": "^0.2.4",
 "wa_set_pkg": "1.0.1",
 "heroku-client": "^3.1.0",
